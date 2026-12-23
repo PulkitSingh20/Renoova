@@ -1,0 +1,9 @@
+flask
+werkzeug
+python-dotenv
+google-generativeai
+Pillow
+opencv-python-headless
+ultralytics
+requests
+numpy
